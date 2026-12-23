@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-mnemo
+      name: '@local/dsh-mnemo'
+      config:
+        dataDir: !!js dshHomePath('mnemo')
+        autoInject: true
+        topK: 5
+        recallTokenBudget: 600
+        mentalModelTokenBudget: 320

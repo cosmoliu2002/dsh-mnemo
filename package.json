@@ -1,0 +1,40 @@
+{
+  "name": "@local/dsh-mnemo",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Local-first bilingual Hindsight Hybrid long-term memory plugin for DeepSeek Harness (4 cognitive networks, bi-temporal entity graph, 4-way RRF recall, Mental Models, calibrated abstention)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/engine.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "engine.js",
+    "reconcile.js",
+    "text_utils.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "memory",
+    "hindsight",
+    "bitemporal",
+    "sqlite"
+  ],
+  "engines": {
+    "node": ">=22.13.0",
+    "dsh": ">=0.2.0-rc.2 <0.4.0-0"
+  },
+  "license": "MIT"
+}
